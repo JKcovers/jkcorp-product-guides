@@ -491,6 +491,8 @@ Expert guides for car owners, wholesalers, and distributors. Written by a 19-yea
 - [Temperature Swings and Cover Condensation](388-temperature-swing-cover-condensation.md)
 - [Windy Season Cover Anchoring](389-windy-season-cover-anchoring.md)
 - [Rainy Season Tire and Wheel Covers](390-rainy-season-tire-wheel-covers.md)
+- [Hurricane Preparation for Vehicles](547-hurricane-preparation-for-vehicles.md)
+- [Heat Wave Car Protection Guide](548-heat-wave-car-protection-guide.md)
 
 
 ---
@@ -658,9 +660,43 @@ Expert guides for car owners, wholesalers, and distributors. Written by a 19-yea
 
 ---
 
+## Industrial & Equipment Covers
+
+- [Forklift Cover Buying Guide](529-forklift-cover-buying-guide.md)
+- [Riding Lawn Mower Cover Guide](530-riding-lawn-mower-cover-guide.md)
+- [Tractor Cover Selection Guide](531-tractor-cover-selection-guide.md)
+- [Fire Extinguisher and Safety Equipment Covers](532-fire-extinguisher-safety-equipment-covers.md)
+- [Equipment Cover for Outdoor Storage](533-equipment-cover-outdoor-storage.md)
+- [Industrial Cover OEM Sourcing Guide](534-industrial-cover-oem-sourcing-guide.md)
+
+---
+
+## Watersports, Instruments & Tool Bags
+
+- [Surfboard Bag Buying Guide](535-surfboard-bag-buying-guide.md)
+- [Surfboard Sock vs Padded Bag](536-surfboard-sock-vs-padded-bag.md)
+- [Custom Surfboard Travel Bag Guide](537-custom-surfboard-travel-bag-guide.md)
+- [Piano Cover Buying Guide](538-piano-cover-buying-guide.md)
+- [Guitar and Drum Bag Guide](539-guitar-and-drum-bag-guide.md)
+- [Tool Bag and Equipment Bag Guide](540-tool-bag-and-equipment-bag-guide.md)
+
+---
+
+## Boat Engine & Motorcycle Helmet Covers
+
+- [Outboard Boat Engine Cover Guide](541-outboard-boat-engine-cover-guide.md)
+- [Boat Engine Cover Material and Fit Guide](542-boat-engine-cover-material-fit.md)
+- [Jet Ski and PWC Engine Cover Guide](543-jet-ski-pwc-engine-cover-guide.md)
+- [Motorcycle Helmet Cover Guide](544-motorcycle-helmet-cover-guide.md)
+- [Helmet Cover for Cold and Rain Protection](545-helmet-cover-cold-rain-protection.md)
+- [Boat and Helmet Cover OEM Sourcing Guide](546-boat-helmet-cover-oem-guide.md)
+
+---
+
 ## Material Compliance & Test Reports
 
 - [How to Read a 600D PVC SVHC Test Report](600d-pvc-svhc-test-report.md)
+- [PFAS, PFC, and PFC-Free Fabrics: A B2B Compliance Guide for Protective Covers](pfas-pfc-free-car-cover-fabric-guide.md)
 
 ---
 
